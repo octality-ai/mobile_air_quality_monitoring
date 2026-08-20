@@ -1,5 +1,6 @@
 # Data files
 *.csv
+*.jsonl
 *.lnk
 
 # Lock files
@@ -45,3 +46,24 @@ raspberry-pi-i2c-sen66/
 # Data files
 *.csv
 data/
+
+# Compiled build artifacts (SIM7600G-H / bcm2835 demo builds)
+*.o
+*.a
+*.ko
+*.mod.c
+*.mod.o
+*.cmd
+*.symvers
+modules.order
+config.log
+config.status
+Makefile.in
+
+# Compiled demo binaries (no extension, built from same-named .cpp)
+src/SIM7600G-H/**/c/AT/AT
+src/SIM7600G-H/**/c/FTP/FTP
+src/SIM7600G-H/**/c/GPS/GPS
+src/SIM7600G-H/**/c/SMS/SMS
+src/SIM7600G-H/**/c/TCP/TCP
+src/SIM7600G-H/**/c/PhoneCall/PhoneCall

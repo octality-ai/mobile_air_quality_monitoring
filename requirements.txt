@@ -4,7 +4,7 @@ pyserial>=3.5
 
 # GPS/GNSS Libraries
 pynmeagps>=1.0.0
-pyubx2>=2.7.0
+pyubx2>=1.2.0
 
 # Sensirion SEN66 Driver and Dependencies
 sensirion-i2c-driver>=1.0.0
